@@ -23,6 +23,10 @@ npm run lint      # ESLint
 npm run preview   # previsualizar build de producción
 ```
 
+## Git
+
+Usar **Conventional Commits**: `type(scope): description`. No incluir `Co-Authored-By: Claude` en ningún commit.
+
 ## Stack
 
 - **React 19** + **TypeScript 6**
