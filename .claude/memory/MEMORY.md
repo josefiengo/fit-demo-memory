@@ -21,7 +21,6 @@
 ## Convenciones
 
 - Conventional Commits: `type(scope): description`
-- Sin `Co-Authored-By: Claude` en commits
 - Ante cambios importantes: actualizar esta memoria, `CLAUDE.md` y commitear
 
 ## Archivos

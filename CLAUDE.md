@@ -19,7 +19,7 @@ npm run lint
 
 ## Git
 
-Conventional Commits: `type(scope): description`. Sin `Co-Authored-By: Claude`.
+Conventional Commits: `type(scope): description`.
 
 ## Memoria
 
